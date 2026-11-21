@@ -2953,7 +2953,7 @@
 		)
 		(uuid "ff4092a5-08e5-4e18-8eca-46913e5848ba")
 	)
-	(label "M0"
+	(label "M1"
 		(at 121.92 135.89 0)
 		(effects
 			(font
@@ -3063,7 +3063,7 @@
 		)
 		(uuid "bbb089e7-2173-413d-a725-042eb3be70ad")
 	)
-	(label "M1"
+	(label "M0"
 		(at 121.92 138.43 0)
 		(effects
 			(font
