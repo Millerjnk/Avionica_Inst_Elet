@@ -1,0 +1,1 @@
+session_id,mode,source,packet_id,timestamp_ms,received_at,received_at_ms,elapsed_s,validation_status,missing_fields,warnings,pressure_hpa,temperature_c,altitude_baro_m,altitude_fused_m,altitude_relative_m,accel_x_g,accel_y_g,accel_z_g,accel_magnitude_g,gyro_x_dps,gyro_y_dps,gyro_z_dps,quat_w,quat_x,quat_y,quat_z,roll_deg,pitch_deg,yaw_deg,rssi_dbm,snr_db,flight_phase,simulated
